@@ -3,7 +3,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Reem+Kufi:wght@400;600&family=Playfair+Display:ital,wght@1,500&display=swap">
 <style>
-/* Layout: an evening-concert page. Asymmetric RTL hero (calligraphic name at the start, a giant "12 دجنبر" at the end), then a quiet single column with a zellige star as the one ornament. */
+/* Layout: an evening-concert page. Asymmetric RTL hero (calligraphic name at the start, a giant "17 دجنبر" at the end), then a quiet single column with a zellige star as the one ornament. */
 :root {
   --bg: #f4f5f7;
   --surface: #ffffff;
@@ -325,9 +325,9 @@ footer .fname { font-family: var(--font-display); font-size: 1.3rem; color: var(
       <p class="note js-wa-soon">رقم التواصل عبر واتساب يُعلن قريباً.</p>
     </div>
     <div class="date-block">
-      <div class="date-num">12</div>
+      <div class="date-num">17</div>
       <div class="date-month">دجنبر 2026</div>
-      <div class="date-meta">السبت · قصر الفنون والثقافة، طنجة</div>
+      <div class="date-meta">الخميس · قصر الفنون والثقافة، طنجة</div>
     </div>
   </header>
 
@@ -533,7 +533,7 @@ footer .fname { font-family: var(--font-display); font-size: 1.3rem; color: var(
       <h2>كل ما تحتاجون معرفته</h2>
     </div>
     <dl class="facts">
-      <div class="fact"><dt>التاريخ</dt><dd>السبت 12 دجنبر 2026</dd></div>
+      <div class="fact"><dt>التاريخ</dt><dd>الخميس 17 دجنبر 2026</dd></div>
       <div class="fact"><dt>المكان</dt><dd>قصر الفنون والثقافة، طنجة<br><a href="https://www.google.com/maps/search/?api=1&query=Palais%20des%20arts%20et%20de%20la%20culture%20Tanger" target="_blank" rel="noopener" style="color:var(--sea);font-weight:400;font-size:.95rem">افتحوا الموقع على الخريطة</a></dd></div>
       <div class="fact"><dt>بداية الحفل</dt><dd class="soon">يُعلن قريباً</dd></div>
       <div class="fact"><dt>فتح الأبواب</dt><dd class="soon">يُعلن قريباً</dd></div>
@@ -550,7 +550,7 @@ footer .fname { font-family: var(--font-display); font-size: 1.3rem; color: var(
     <div class="faq">
       <details>
         <summary>متى يبدأ الحفل؟</summary>
-        <p class="answer">الحفل يوم السبت 12 دجنبر 2026. سنعلن ساعة البداية وموعد فتح الأبواب قريباً على هذه الصفحة.</p>
+        <p class="answer">الحفل يوم الخميس 17 دجنبر 2026. سنعلن ساعة البداية وموعد فتح الأبواب قريباً على هذه الصفحة.</p>
       </details>
       <details>
         <summary>أين يقام الحفل؟</summary>
@@ -598,22 +598,22 @@ footer .fname { font-family: var(--font-display); font-size: 1.3rem; color: var(
 
   <footer>
     <span><span class="fname">كورال نساء تنجيس</span> · <span lang="fr" dir="ltr">Les Choristes de Tangis</span></span>
-    <span>طنجة · 12 دجنبر 2026</span>
+    <span>طنجة · 17 دجنبر 2026</span>
   </footer>
 </div>
 
 <script>
 // Fill these in when known
-const WA_NUMBER = "212697842073"; // international format, digits only
+const WA_NUMBER = "212635015332"; // international format, digits only
 const PAGE_URL  = "https://choristes-tanger.netlify.app/"; // public link to this page
-const EVENT_START = new Date("2026-12-12T00:00:00+01:00"); // Tangier time; update when the start time is set
+const EVENT_START = new Date("2026-12-17T00:00:00+01:00"); // Tangier time; update when the start time is set
 
 const url = PAGE_URL || location.href;
-const shareText = "كورال نساء تنجيس في حفل موسيقي يوم السبت 12 دجنبر 2026 بقصر الفنون والثقافة بطنجة 🎶\n" + url;
+const shareText = "كورال نساء تنجيس في حفل موسيقي يوم الخميس 17 دجنبر 2026 بقصر الفنون والثقافة بطنجة 🎶\n" + url;
 
 // WhatsApp contact
 if (WA_NUMBER) {
-  const waHref = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent("السلام عليكم، أريد معلومات عن حفل كورال نساء تنجيس يوم 12 دجنبر.");
+  const waHref = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent("السلام عليكم، أريد معلومات عن حفل كورال نساء تنجيس يوم 17 دجنبر.");
   document.querySelectorAll(".js-wa").forEach(a => { a.href = waHref; a.hidden = false; });
   document.querySelectorAll(".js-wa-soon").forEach(el => el.hidden = true);
   const pretty = "+" + WA_NUMBER;
@@ -646,7 +646,7 @@ document.getElementById("share-ig").addEventListener("click", async () => {
     let file = null;
     try {
       const blob = await (await fetch(STORY_IMAGE)).blob();
-      file = new File([blob], "choristes-tanger-12-dejenbre.jpg", { type: "image/jpeg" });
+      file = new File([blob], "choristes-tanger-17-dejenbre.jpg", { type: "image/jpeg" });
     } catch (e) {}
     if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
       await navigator.share({ files: [file], title: "كورال نساء تنجيس", text: shareText });
